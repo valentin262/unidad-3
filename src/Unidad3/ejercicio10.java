@@ -1,19 +1,18 @@
-package ejercicio10;
+package Unidad3;
 
 import java.util.Scanner;
 
 public class ejercicio10 {
-	
-	
+
 	static Scanner entrada = new Scanner(System.in);
-	
+
 	static String nombre;
 	static double precio = 0;
-	
+
 	public static void main(String[] args) {
-		
-		pedirDatos ();
-		imprimirEtiquetas ();
+
+		pedirDatos(nombre, precio);
+		imprimirEtiquetas();
 
 	}
 
@@ -23,24 +22,22 @@ public class ejercicio10 {
 	
 	do {
 		
-		System.out.println("Ingrese su nombre: ");
-		String nombre = entrada.nextLine();
+		System.out.println("Ingrese el nombre del producto: ");
+		String nomProducto = entrada.nextLine();
 		System.out.println("Ingrese el precio del producto");
 		double precProducto = entrada.nextDouble();
 		System.out.println("\nSALIR DEL PROGRAMA: ");
 		
 		
-	} while ();
+	} while (precio > 0);
 	
-	
-	
-		}
+	System.out.println("EL precio es mayor");
 
-	private static void imprimirEtiquetas() {
-		
-		
-		
-		
+	private static String imprimirEtiquetas(String nombre, double precio) {
+
+		System.out.println("El nombre del producto es: " + nombre);
+		System.out.println("El precio del producto es: " + precio);
+
 	}
 
 }

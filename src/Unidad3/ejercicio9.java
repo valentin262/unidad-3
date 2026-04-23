@@ -1,4 +1,4 @@
-package ejercicio9;
+package Unidad3;
 
 import java.util.Scanner;
 
