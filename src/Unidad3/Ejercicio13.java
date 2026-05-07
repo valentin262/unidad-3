@@ -20,7 +20,7 @@ public class Ejercicio13 {
 	}
 
 
-	private static void contadorVocales (String frase, int sumVocales, int cantVocales) {
+	private static int contadorVocales (String frase, int sumVocales, int cantVocales) {
 
 		
 		for (int i = 0; i < cantVocales; i++) {
@@ -29,12 +29,15 @@ public class Ejercicio13 {
 					|| frase.charAt(i) == 'u') {
 				sumVocales++;
 
+			
+			
 			}
 
 		}
 
 		System.out.println("La cantidad de vocales son: " + sumVocales);
 
+		return sumVocales;	
 	}
 
 }
